@@ -23,16 +23,6 @@ Me chamo João Gabriel da Costa Bordinhon, tenho 20 anos e sou natural de São J
 
 ---
 
-### 📊 Estatísticas
-
-<div align="center">
-  <a href="https://github.com/joao-bordinhon1405">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=joao-bordinhon1405&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joao-bordinhon1405&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</div>
-
----
 
 ### 📫 Onde me encontrar
 
